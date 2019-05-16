@@ -1,5 +1,3 @@
-# Competitor analysis
-
 ## Alleenstaande vaders
 
 Pro's:
