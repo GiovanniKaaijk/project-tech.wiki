@@ -57,3 +57,7 @@ Op de site zullen de gebruikers ervoor kunnen kiezen wat zij zoeken: een man, vr
 - When I get liked by someone else, I want to be noticed, so I know people are liking me
 - When someone else likes me, I want to receive a notification, so I know I have got a new match.
 - When I am swiping, I want to get featured people with similar interests, so I can like people who I like.
+
+## Ontwerp
+
+Prototype: https://invis.io/FQB13239075T52
