@@ -5,7 +5,9 @@ The product will be used by international students who are looking for a partner
 Kind of possible matches:
 
 Man - women
+
 Man - man
+
 Women - women
 
 # User actions
