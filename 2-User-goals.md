@@ -4,11 +4,12 @@ The product will be used by international students who are looking for a partner
 
 Kind of possible matches:
 
-Man - women
-
-Man - man
-
-Women - women
+- Man looking for women
+- Man looking for men
+- Man looking for women and men
+- Female looking for men
+- Female looking for women
+- Female looking for women and men
 
 # User actions
 
