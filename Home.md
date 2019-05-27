@@ -8,4 +8,4 @@ Wiki project tech
 - Requirements
 - Branding style guide
 - The product
-- 
+- Local machine preferences
