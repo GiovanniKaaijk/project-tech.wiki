@@ -1,21 +1,27 @@
-# Gebruikersdoelen
+# User goals
 
-Ik zal de site maken voor internationale studenten die op zoek zijn naar een partner. De gebruikers op de app zullen dus op zoek zijn naar een date of een relatie.
-Op de site zullen de gebruikers ervoor kunnen kiezen wat zij zoeken: een man, vrouw of beide.
+The product will be used by international students who are looking for a partner. The users will be looking for a date or a relationship. The product will only be used by international students who study abroad, so they can meet other international students.
+
+Kind of possible matches:
+
+Man - women
+Man - man
+Women - women
 
 # User actions
 
-- Registreren
-- Informatie over jezelf toevoegen
-- Profielfoto toevoegen
-- Gebruikers liken
-- Berichten versturen
-- Berichten ontvangen
+- Register
+- Add information about yourself
+- Add a profile picture
+- Like users
+- Get matched
+- Send messages
+- Receive messages
 
 # Playful interactions
 
-- Video gesprekken
-- Gif / foto's versturen
+- Video calls
+- Gif / picture messages
 
 # User journeys
 
