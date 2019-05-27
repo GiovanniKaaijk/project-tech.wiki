@@ -26,7 +26,7 @@ Women - women
 # User journeys
 
 - When I like someone and get a new match, I want to receive feedback, so I know I have got a new match.
-- When I like someone, I want my like to be registered and get feedback when succeed, so I know I liked someone
+- **When I like someone, I want my like to be registered and get feedback when succeed, so I know I liked someone**
 - When I get liked by someone else, I want to be noticed, so I know people are liking me
 - When someone else likes me, I want to receive a notification, so I know I have got a new match.
 - When I am swiping, I want to get featured people with similar interests, so I can like people who I like.
