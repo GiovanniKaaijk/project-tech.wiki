@@ -1,6 +1,6 @@
 ## Alleenstaande vaders
 
-Pro:
+Pros:
 - Blocks fake email adresses
 - 52% man, 48% women. This is about even
 - Controls the data filled in by the user to make sure everyone is real
@@ -13,7 +13,7 @@ Cons:
 
 ## OkCupid
 
-Pro:
+Pros:
 - A lot of diversity in the potential matches
 - Shows people based on interests of the user
 - Cheap premium features (5 euro)
@@ -21,6 +21,33 @@ Pro:
 Cons:
 - Only available in English
 - A lot of advertising
+
+## Badoo
+
+Pros:
+- Filter people on activity
+- Send a chat request before being a match
+
+Cons:
+- Visitors, matches, messages and favorites are on the same page which makes it unclear and hard to find chats back.
+- Minimum age range is 4 years, you have to search at least 18-22 
+
+## Zoosk
+
+Pros:
+- Uses an algorithm to find the best possible matches
+
+Cons:
+- Almost all features cost money
+
+## Pepper
+
+Pros:
+- Only real profiles
+- Upload photo and videos
+
+Cons:
+- You can only respond to messages with a membership
 
 ## The ideal dating site
 
