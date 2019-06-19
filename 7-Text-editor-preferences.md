@@ -39,3 +39,7 @@ I changed to theme to 'Atom one dark', this theme has some more colors than the 
 
 ### Beautify
 I added Beautify to my VsCode, Beautify is a extension that styles your code, making it better readable. Beautify supports HTML, CSS, JS, JSON and SASS.
+##### Source
+- <a href="http://brackets.io/">Brackets</a>
+- <a href="https://www.jetbrains.com/phpstorm/">Jetbrains</a>
+- <a href="https://code.visualstudio.com/">Visual studio code</a>
